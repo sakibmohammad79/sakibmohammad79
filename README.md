@@ -1,43 +1,96 @@
-![logo](https://github.com/sakibmohammad79/sakibmohammad79/blob/main/banner1.png)
-<h1 align="center">Hi 👋, I'm Md. Sakib</h1>
-<h3 align="center">A passionate web developer from Bangladesh.</h3>
+# Md. Sakib
 
-<img align="right" alt="coding" width="400" src="https://camo.githubusercontent.com/7de37139d0b4c1ce40865e799b446c0e963a3dd8fb68d239707237c40604fa3d/68747470733a2f2f63646e2e6472696262626c652e636f6d2f75736572732f3733303730332f73637265656e73686f74732f363538313234332f6176656e746f2e676966">
+**Full Stack Developer · Jr. Software Engineer at Fytobyte · Chittagong, Bangladesh**
 
+I build practical web applications with TypeScript, React, Next.js, Node.js and PostgreSQL, and I'm expanding into DevOps, cloud infrastructure and automated deployment. I hold a BSc in Computer Science and Engineering.
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=sakibmohammad79&label=Profile%20views&color=0e75b6&style=flat" alt="sakibmohammad79" /> </p>
+[Portfolio](https://mdsakib-dev.vercel.app) · [LinkedIn](https://www.linkedin.com/in/md-sakib-067392278/)
 
-- 🧑‍💻 I’m currently studying Computer Science & Engineering department at BGC Trust University Bangladesh.
+## Selected projects
 
-- 📚 I’m currently learning **Full Stack Web Development**
+### [Full Stack DevOps Lab](https://github.com/sakibmohammad79/fullstack-devops-lab)
 
-- 🛍 My Project: [Blood Care](https://blood-donation-client-one.vercel.app/)
+A small task app used to practise a complete delivery pipeline. Every push to `main` builds the Docker images, pushes them to Amazon ECR and deploys to EC2, with health checks and automatic rollback.
 
-- 🛍 My Project: [Summer Camp Sports Management system](https://wolves-sports.web.app/)
+`Next.js` `Express` `PostgreSQL` `Docker Compose` `Nginx` `GitHub Actions` `AWS`
 
-- 🛍 My Project: [Toy Management System](https://toy-marketplace-ass11.web.app/)
+### Real-Time Chat · [API](https://github.com/sakibmohammad79/chat-app-backend) · [Mobile app](https://github.com/sakibmohammad79/Chat-App-React-Native)
 
-- 🗃 All of my projects are available at [My Portfolio](https://my-portfolio-client-xi.vercel.app/)
-- 💬 Ask me about **Web Development**
+Private and group messaging with typing indicators, online presence, replies and reactions. Uses JWT access tokens with rotating refresh tokens. GitHub Actions tests the mobile app and builds the Android APK.
 
-- 📫 How to reach me **mohammadsakib7679@gmail.com**
+`Express` `Socket.IO` `Prisma` `PostgreSQL` `React Native` `Redux Toolkit`
 
-- 📄 Know about my experiences [https://drive.google.com/file/d/152kvFC0N2T4HUbQ5zS0_RRYXnUodSdrD/view?usp=drive_link](https://drive.google.com/file/d/152kvFC0N2T4HUbQ5zS0_RRYXnUodSdrD/view?usp=drive_link)
+### Crop Disease Detection · [API](https://github.com/sakibmohammad79/crop-disease-detection-backend) · [Web](https://github.com/sakibmohammad79/crop-disease-detection-frontend) · [ML service](https://github.com/sakibmohammad79/crop-disease-ml-service)
 
-- ⚡ Fun fact **I am funny!😃**
+Farmers upload leaf photos for disease analysis. The system is split into a web client, a role-based API and a Python image-classification service.
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://www.linkedin.com/in/md-sakib-067392278/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/md-sakib-067392278/" height="30" width="40" /></a>
-<a href="https://www.facebook.com/profile.php?id=100011373134077" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="https://www.facebook.com/profile.php?id=100011373134077" height="30" width="40" /></a>
-<a href="https://www.instagram.com/md_sakib75/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="https://www.instagram.com/md_sakib75/" height="30" width="40" /></a>
-</p>
+`Next.js` `Express` `Prisma` `PostgreSQL` `FastAPI` `TensorFlow`
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://nextjs.org/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="nextjs" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://redux.js.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" alt="redux" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> </p>
+### Accounting Ledger · [API](https://github.com/sakibmohammad79/Account-Ledger-Backend) · [Web](https://github.com/sakibmohammad79/Account-Ledger-Frontend)
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=sakibmohammad79&show_icons=true&locale=en&layout=compact" alt="sakibmohammad79" /></p>
+Double-entry bookkeeping that rejects unbalanced transactions and produces a journal, trial balance, balance sheet and income statement.
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=sakibmohammad79&show_icons=true&locale=en" alt="sakibmohammad79" /></p>
+`Next.js` `Express` `Prisma` `PostgreSQL` `Zod` `shadcn/ui`
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=sakibmohammad79&" alt="sakibmohammad79" /></p>
+### Pet Adoption Platform · [Live](https://pet-adoption-frontend-roan.vercel.app) · [API](https://github.com/sakibmohammad79/pet-adoption-server) · [Web](https://github.com/sakibmohammad79/pet-adoption-frontend)
+
+Separate dashboards for admins, publishers and adopters, with admin approval for listings and adoption requests.
+
+`Next.js` `Redux Toolkit` `Express` `Prisma` `PostgreSQL`
+
+## Skills
+
+**Frontend**
+
+![TypeScript](https://img.shields.io/badge/TypeScript-334155?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-334155?style=flat-square&logo=javascript&logoColor=white)
+![React](https://img.shields.io/badge/React-334155?style=flat-square&logo=react&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-334155?style=flat-square&logo=nextdotjs&logoColor=white)
+![Redux](https://img.shields.io/badge/Redux-334155?style=flat-square&logo=redux&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-334155?style=flat-square&logo=tailwindcss&logoColor=white)
+![shadcn/ui](https://img.shields.io/badge/shadcn%2Fui-334155?style=flat-square&logo=shadcnui&logoColor=white)
+
+**Backend and databases**
+
+![Node.js](https://img.shields.io/badge/Node.js-334155?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-334155?style=flat-square&logo=express&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-334155?style=flat-square&logo=prisma&logoColor=white)
+![Zod](https://img.shields.io/badge/Zod-334155?style=flat-square&logo=zod&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-334155?style=flat-square&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-334155?style=flat-square&logo=mongodb&logoColor=white)
+
+**DevOps and cloud (learning)**
+
+![Docker](https://img.shields.io/badge/Docker-334155?style=flat-square&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-334155?style=flat-square&logo=githubactions&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-334155?style=flat-square)
+![Linux](https://img.shields.io/badge/Linux-334155?style=flat-square&logo=linux&logoColor=white)
+
+**Tools:** Git, GitHub, VS Code, AI-assisted development tools
+
+## DevOps and cloud journey
+
+Practised so far in the [DevOps Lab](https://github.com/sakibmohammad79/fullstack-devops-lab):
+
+- Multi-stage Docker images that run as a non-root user
+- Docker Compose with health checks and a separate database migration step
+- GitHub Actions signing in to AWS through OIDC, with no stored access keys
+- Deployment to EC2 through AWS Systems Manager, with rollback when a health check fails
+
+Next: automated tests in the pipeline, HTTPS, monitoring and infrastructure as code.
+
+## GitHub activity
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=sakibmohammad79&theme=github-dark&hide_border=true">
+  <img alt="Contribution activity over the last month" src="https://github-readme-activity-graph.vercel.app/graph?username=sakibmohammad79&theme=github-light&hide_border=true" width="100%">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=sakibmohammad79&theme=github_dark">
+  <img alt="Top languages by repository" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=sakibmohammad79&theme=default">
+</picture>
+
+## Contact
+
+The best way to reach me is [LinkedIn](https://www.linkedin.com/in/md-sakib-067392278/), or through my [portfolio](https://mdsakib-dev.vercel.app).
