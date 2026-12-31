@@ -14,23 +14,23 @@ I build practical web applications from interface to database: responsive React 
 
 #### Frontend
 
-<img src="./assets/stack/javascript.png" width="80" alt="JavaScript"> <img src="./assets/stack/typescript.png" width="80" alt="TypeScript"> <img src="./assets/stack/react.png" width="80" alt="React"> <img src="./assets/stack/nextdotjs.png" width="80" alt="Next.js"> <img src="./assets/stack/tailwindcss.png" width="80" alt="Tailwind CSS"> <img src="./assets/stack/shadcnui.png" width="80" alt="shadcn/ui"> <img src="./assets/stack/redux.png" width="80" alt="Redux">
+<img src="./assets/stack/javascript.png" width="72" alt="JavaScript"> <img src="./assets/stack/typescript.png" width="72" alt="TypeScript"> <img src="./assets/stack/react.png" width="72" alt="React"> <img src="./assets/stack/nextdotjs.png" width="72" alt="Next.js"> <img src="./assets/stack/tailwindcss.png" width="72" alt="Tailwind CSS"> <img src="./assets/stack/shadcnui.png" width="72" alt="shadcn/ui"> <img src="./assets/stack/redux.png" width="72" alt="Redux">
 
 #### Backend
 
-<img src="./assets/stack/nodedotjs.png" width="80" alt="Node.js"> <img src="./assets/stack/express.png" width="80" alt="Express.js"> <img src="./assets/stack/api.png" width="80" alt="REST API"> <img src="./assets/stack/prisma.png" width="80" alt="Prisma"> <img src="./assets/stack/zod.png" width="80" alt="Zod">
+<img src="./assets/stack/nodedotjs.png" width="72" alt="Node.js"> <img src="./assets/stack/express.png" width="72" alt="Express.js"> <img src="./assets/stack/api.png" width="72" alt="REST API"> <img src="./assets/stack/prisma.png" width="72" alt="Prisma"> <img src="./assets/stack/zod.png" width="72" alt="Zod">
 
 #### Database and backend services
 
-<img src="./assets/stack/postgresql.png" width="80" alt="PostgreSQL"> <img src="./assets/stack/mongodb.png" width="80" alt="MongoDB"> <img src="./assets/stack/supabase.png" width="80" alt="Supabase">
+<img src="./assets/stack/postgresql.png" width="72" alt="PostgreSQL"> <img src="./assets/stack/mongodb.png" width="72" alt="MongoDB"> <img src="./assets/stack/supabase.png" width="72" alt="Supabase">
 
 #### DevOps and cloud
 
-<img src="./assets/stack/docker.png" width="80" alt="Docker"> <img src="./assets/stack/compose.png" width="80" alt="Docker Compose"> <img src="./assets/stack/githubactions.png" width="80" alt="GitHub Actions"> <img src="./assets/stack/amazonwebservices.png" width="80" alt="AWS"> <img src="./assets/stack/linux.png" width="80" alt="Linux">
+<img src="./assets/stack/docker.png" width="72" alt="Docker"> <img src="./assets/stack/compose.png" width="72" alt="Docker Compose"> <img src="./assets/stack/githubactions.png" width="72" alt="GitHub Actions"> <img src="./assets/stack/amazonwebservices.png" width="72" alt="AWS"> <img src="./assets/stack/linux.png" width="72" alt="Linux">
 
 #### Tools
 
-<img src="./assets/stack/git.png" width="80" alt="Git"> <img src="./assets/stack/github.png" width="80" alt="GitHub"> <img src="./assets/stack/visualstudiocode.png" width="80" alt="VS Code"> <img src="./assets/stack/anti.png" width="80" alt="Antigravity">
+<img src="./assets/stack/git.png" width="72" alt="Git"> <img src="./assets/stack/github.png" width="72" alt="GitHub"> <img src="./assets/stack/visualstudiocode.png" width="72" alt="VS Code"> <img src="./assets/stack/anti.png" width="72" alt="Antigravity">
 
 ## Featured projects
 
@@ -59,4 +59,4 @@ I'm learning by shipping. This is the pipeline I built for the [DevOps Lab](http
 
 ## Let's connect
 
-<a href="https://www.linkedin.com/in/md-sakib-067392278/"><img src="./assets/contact/linkedin.png" width="160" alt="LinkedIn"></a> <a href="mailto:mohammadsakib7679@gmail.com"><img src="./assets/contact/email.png" width="160" alt="Email"></a> <a href="https://mdsakib-dev.vercel.app"><img src="./assets/contact/portfolio.png" width="160" alt="Portfolio"></a> <a href="https://github.com/sakibmohammad79"><img src="./assets/contact/github.png" width="160" alt="GitHub"></a>
+<a href="https://www.linkedin.com/in/md-sakib-067392278/"><img src="./assets/contact/linkedin.png" width="150" alt="LinkedIn"></a> <a href="mailto:mohammadsakib7679@gmail.com"><img src="./assets/contact/email.png" width="150" alt="Email"></a> <a href="https://mdsakib-dev.vercel.app"><img src="./assets/contact/portfolio.png" width="150" alt="Portfolio"></a> <a href="https://github.com/sakibmohammad79"><img src="./assets/contact/github.png" width="150" alt="GitHub"></a>
