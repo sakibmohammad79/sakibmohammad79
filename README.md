@@ -1,96 +1,62 @@
-# Md. Sakib
+<a href="https://mdsakib-dev.vercel.app"><img src="./assets/banner.png" width="100%" alt="Md. Sakib, Full Stack Developer. Building Modern Web Applications."></a>
 
-**Full Stack Developer · Jr. Software Engineer at Fytobyte · Chittagong, Bangladesh**
+## Hi, I'm Md. Sakib 👋
 
-I build practical web applications with TypeScript, React, Next.js, Node.js and PostgreSQL, and I'm expanding into DevOps, cloud infrastructure and automated deployment. I hold a BSc in Computer Science and Engineering.
+**Jr. Software Engineer at FYTOBYTE** · Chittagong, Bangladesh
 
-[Portfolio](https://mdsakib-dev.vercel.app) · [LinkedIn](https://www.linkedin.com/in/md-sakib-067392278/)
+I build practical web applications from interface to database: responsive React and Next.js frontends, REST APIs in Node.js, and data models in PostgreSQL and MongoDB.
 
-## Selected projects
+🎯 Growing as a **Full Stack Software Engineer**<br>
+☁️ Expanding into **DevOps, cloud infrastructure and automated deployment**<br>
+🎓 BSc in **Computer Science and Engineering**
 
-### [Full Stack DevOps Lab](https://github.com/sakibmohammad79/fullstack-devops-lab)
+## Tech stack
 
-A small task app used to practise a complete delivery pipeline. Every push to `main` builds the Docker images, pushes them to Amazon ECR and deploys to EC2, with health checks and automatic rollback.
+#### Frontend
 
-`Next.js` `Express` `PostgreSQL` `Docker Compose` `Nginx` `GitHub Actions` `AWS`
+<img src="./assets/stack/javascript.png" width="80" alt="JavaScript"> <img src="./assets/stack/typescript.png" width="80" alt="TypeScript"> <img src="./assets/stack/react.png" width="80" alt="React"> <img src="./assets/stack/nextdotjs.png" width="80" alt="Next.js"> <img src="./assets/stack/tailwindcss.png" width="80" alt="Tailwind CSS"> <img src="./assets/stack/shadcnui.png" width="80" alt="shadcn/ui"> <img src="./assets/stack/redux.png" width="80" alt="Redux">
 
-### Real-Time Chat · [API](https://github.com/sakibmohammad79/chat-app-backend) · [Mobile app](https://github.com/sakibmohammad79/Chat-App-React-Native)
+#### Backend
 
-Private and group messaging with typing indicators, online presence, replies and reactions. Uses JWT access tokens with rotating refresh tokens. GitHub Actions tests the mobile app and builds the Android APK.
+<img src="./assets/stack/nodedotjs.png" width="80" alt="Node.js"> <img src="./assets/stack/express.png" width="80" alt="Express.js"> <img src="./assets/stack/api.png" width="80" alt="REST API"> <img src="./assets/stack/prisma.png" width="80" alt="Prisma"> <img src="./assets/stack/zod.png" width="80" alt="Zod">
 
-`Express` `Socket.IO` `Prisma` `PostgreSQL` `React Native` `Redux Toolkit`
+#### Database and backend services
 
-### Crop Disease Detection · [API](https://github.com/sakibmohammad79/crop-disease-detection-backend) · [Web](https://github.com/sakibmohammad79/crop-disease-detection-frontend) · [ML service](https://github.com/sakibmohammad79/crop-disease-ml-service)
+<img src="./assets/stack/postgresql.png" width="80" alt="PostgreSQL"> <img src="./assets/stack/mongodb.png" width="80" alt="MongoDB"> <img src="./assets/stack/supabase.png" width="80" alt="Supabase">
 
-Farmers upload leaf photos for disease analysis. The system is split into a web client, a role-based API and a Python image-classification service.
+#### DevOps and cloud
 
-`Next.js` `Express` `Prisma` `PostgreSQL` `FastAPI` `TensorFlow`
+<img src="./assets/stack/docker.png" width="80" alt="Docker"> <img src="./assets/stack/compose.png" width="80" alt="Docker Compose"> <img src="./assets/stack/githubactions.png" width="80" alt="GitHub Actions"> <img src="./assets/stack/amazonwebservices.png" width="80" alt="AWS"> <img src="./assets/stack/linux.png" width="80" alt="Linux">
 
-### Accounting Ledger · [API](https://github.com/sakibmohammad79/Account-Ledger-Backend) · [Web](https://github.com/sakibmohammad79/Account-Ledger-Frontend)
+#### Tools
 
-Double-entry bookkeeping that rejects unbalanced transactions and produces a journal, trial balance, balance sheet and income statement.
+<img src="./assets/stack/git.png" width="80" alt="Git"> <img src="./assets/stack/github.png" width="80" alt="GitHub"> <img src="./assets/stack/visualstudiocode.png" width="80" alt="VS Code"> <img src="./assets/stack/anti.png" width="80" alt="Antigravity">
 
-`Next.js` `Express` `Prisma` `PostgreSQL` `Zod` `shadcn/ui`
+## Featured projects
 
-### Pet Adoption Platform · [Live](https://pet-adoption-frontend-roan.vercel.app) · [API](https://github.com/sakibmohammad79/pet-adoption-server) · [Web](https://github.com/sakibmohammad79/pet-adoption-frontend)
+<a href="https://github.com/sakibmohammad79/fullstack-devops-lab"><img src="./assets/projects/devops-lab.png" width="420" alt="Full Stack DevOps Lab: a task app delivered from git push to EC2 with health checks and automatic rollback"></a> <a href="https://github.com/sakibmohammad79/chat-app-backend"><img src="./assets/projects/chat.png" width="420" alt="Real-Time Chat: private and group messaging with presence, replies and reactions"></a> <a href="https://github.com/sakibmohammad79/crop-disease-detection-backend"><img src="./assets/projects/crop.png" width="420" alt="Crop Disease Detection: web app, role-based API and Python ML service"></a> <a href="https://github.com/sakibmohammad79/Account-Ledger-Backend"><img src="./assets/projects/ledger.png" width="420" alt="Accounting Ledger: double-entry bookkeeping with financial reports"></a> <a href="https://pet-adoption-frontend-roan.vercel.app"><img src="./assets/projects/pet-adoption.png" width="420" alt="Pet Adoption Platform: role-based dashboards for admins, publishers and adopters"></a> <a href="https://quranscript.vercel.app"><img src="./assets/projects/script.png" width="420" alt="Script Studio: writes YouTube titles, descriptions and tags for Quran recitation channels"></a>
 
-Separate dashboards for admins, publishers and adopters, with admin approval for listings and adoption requests.
-
-`Next.js` `Redux Toolkit` `Express` `Prisma` `PostgreSQL`
-
-## Skills
-
-**Frontend**
-
-![TypeScript](https://img.shields.io/badge/TypeScript-334155?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-334155?style=flat-square&logo=javascript&logoColor=white)
-![React](https://img.shields.io/badge/React-334155?style=flat-square&logo=react&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-334155?style=flat-square&logo=nextdotjs&logoColor=white)
-![Redux](https://img.shields.io/badge/Redux-334155?style=flat-square&logo=redux&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-334155?style=flat-square&logo=tailwindcss&logoColor=white)
-![shadcn/ui](https://img.shields.io/badge/shadcn%2Fui-334155?style=flat-square&logo=shadcnui&logoColor=white)
-
-**Backend and databases**
-
-![Node.js](https://img.shields.io/badge/Node.js-334155?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-334155?style=flat-square&logo=express&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-334155?style=flat-square&logo=prisma&logoColor=white)
-![Zod](https://img.shields.io/badge/Zod-334155?style=flat-square&logo=zod&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-334155?style=flat-square&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-334155?style=flat-square&logo=mongodb&logoColor=white)
-
-**DevOps and cloud (learning)**
-
-![Docker](https://img.shields.io/badge/Docker-334155?style=flat-square&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-334155?style=flat-square&logo=githubactions&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-334155?style=flat-square)
-![Linux](https://img.shields.io/badge/Linux-334155?style=flat-square&logo=linux&logoColor=white)
-
-**Tools:** Git, GitHub, VS Code, AI-assisted development tools
+| Project | Links |
+| :-- | :-- |
+| **DevOps Lab** | [Repository](https://github.com/sakibmohammad79/fullstack-devops-lab) |
+| **Real-Time Chat** | [API](https://github.com/sakibmohammad79/chat-app-backend) · [Mobile](https://github.com/sakibmohammad79/Chat-App-React-Native) |
+| **Crop Disease** | [API](https://github.com/sakibmohammad79/crop-disease-detection-backend) · [Web](https://github.com/sakibmohammad79/crop-disease-detection-frontend) · [ML service](https://github.com/sakibmohammad79/crop-disease-ml-service) |
+| **Accounting Ledger** | [API](https://github.com/sakibmohammad79/Account-Ledger-Backend) · [Web](https://github.com/sakibmohammad79/Account-Ledger-Frontend) |
+| **Pet Adoption** | [**Live demo**](https://pet-adoption-frontend-roan.vercel.app) · [API](https://github.com/sakibmohammad79/pet-adoption-server) · [Web](https://github.com/sakibmohammad79/pet-adoption-frontend) |
+| **Script Studio** | [**Live demo**](https://quranscript.vercel.app) · [Repository](https://github.com/sakibmohammad79/script-automation) |
 
 ## DevOps and cloud journey
 
-Practised so far in the [DevOps Lab](https://github.com/sakibmohammad79/fullstack-devops-lab):
+I'm learning by shipping. This is the pipeline I built for the [DevOps Lab](https://github.com/sakibmohammad79/fullstack-devops-lab): each push to `main` builds the containers, stores them in Amazon ECR and deploys them to a Linux server on EC2.
 
-- Multi-stage Docker images that run as a non-root user
-- Docker Compose with health checks and a separate database migration step
-- GitHub Actions signing in to AWS through OIDC, with no stored access keys
-- Deployment to EC2 through AWS Systems Manager, with rollback when a health check fails
+<img src="./assets/pipeline-build.png" width="420" alt="Step 1, build and deliver: a git push to main starts GitHub Actions, which builds the images, stores them in Amazon ECR and deploys through AWS Systems Manager"> <img src="./assets/pipeline-run.png" width="420" alt="Step 2, run on Amazon EC2: a Linux server runs Nginx, a Next.js frontend, an Express backend and PostgreSQL with Docker Compose">
 
-Next: automated tests in the pipeline, HTTPS, monitoring and infrastructure as code.
+✅ Health checks run after every deploy. If one fails, the previous version is restored automatically.
 
 ## GitHub activity
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=sakibmohammad79&theme=github-dark&hide_border=true">
-  <img alt="Contribution activity over the last month" src="https://github-readme-activity-graph.vercel.app/graph?username=sakibmohammad79&theme=github-light&hide_border=true" width="100%">
-</picture>
+<img src="https://streak-stats.demolab.com/?user=sakibmohammad79&background=1A1B27&border=1A1B27&stroke=29345F&ring=8B7BFF&fire=8B7BFF&currStreakNum=EAEEFB&sideNums=EAEEFB&currStreakLabel=B18CFF&sideLabels=A9B4D4&dates=8793B8&border_radius=4&disable_animations=true" width="490" alt="GitHub contributions and streak"> <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=sakibmohammad79&theme=tokyonight" width="328" alt="Top languages by repository">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=sakibmohammad79&theme=github_dark">
-  <img alt="Top languages by repository" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=sakibmohammad79&theme=default">
-</picture>
+## Let's connect
 
-## Contact
-
-The best way to reach me is [LinkedIn](https://www.linkedin.com/in/md-sakib-067392278/), or through my [portfolio](https://mdsakib-dev.vercel.app).
+<a href="https://www.linkedin.com/in/md-sakib-067392278/"><img src="./assets/contact/linkedin.png" width="160" alt="LinkedIn"></a> <a href="mailto:mohammadsakib7679@gmail.com"><img src="./assets/contact/email.png" width="160" alt="Email"></a> <a href="https://mdsakib-dev.vercel.app"><img src="./assets/contact/portfolio.png" width="160" alt="Portfolio"></a> <a href="https://github.com/sakibmohammad79"><img src="./assets/contact/github.png" width="160" alt="GitHub"></a>
